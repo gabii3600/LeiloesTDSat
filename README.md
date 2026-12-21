@@ -16,7 +16,7 @@ O projeto consiste em um sistema informatizado para uma casa de leilões. O obje
 
 
 
-\## Configuração do Banco de Dados
+## Configuração do Banco de Dados
 
 
 
