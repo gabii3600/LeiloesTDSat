@@ -23,7 +23,7 @@ public class conectaDAO {
         try {
         
         String senha = System.getenv("MYSQL_PASSWORD");
-conn = DriverManager.getConnection("jdbc:mysql://localhost/uc11?user=root&password=" + (senha != null ? senha : "") + "&useSSL=false");
+conn = DriverManager.getConnection("jdbc:mysql://localhost/uc11?user=root&password=" + senha + "&useSSL=false&allowPublicKeyRetrieval=true");
             
         } catch (SQLException erro){
             JOptionPane.showMessageDialog(null, "Erro ConectaDAO" + erro.getMessage());
