@@ -16,7 +16,7 @@ public class vendasVIEW extends javax.swing.JFrame {
 private void listarVendas() {
     try {
         ProdutosDAO produtosdao = new ProdutosDAO();
-        DefaultTableModel model = (DefaultTableModel) listaVendas.getModel();
+        DefaultTableModel model = (DefaultTableModel) listavendas.getModel();
         model.setNumRows(0);
         ArrayList<ProdutosDTO> listagem = produtosdao.listarProdutosVendidos();
         for (int i = 0; i < listagem.size(); i++) {
@@ -36,13 +36,13 @@ private void listarVendas() {
     private void initComponents() {
 
         jScrollPane1 = new javax.swing.JScrollPane();
-        ListaVendas = new javax.swing.JTable();
-        Label1 = new javax.swing.JLabel();
+        listavendas = new javax.swing.JTable();
+        JLabel1 = new javax.swing.JLabel();
         btnvoltar = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        ListaVendas.setModel(new javax.swing.table.DefaultTableModel(
+        listavendas.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null},
                 {null, null, null, null},
@@ -53,11 +53,11 @@ private void listarVendas() {
                 "ID", "Nome", "Voltar", "Status"
             }
         ));
-        jScrollPane1.setViewportView(ListaVendas);
+        jScrollPane1.setViewportView(listavendas);
 
-        Label1.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
-        Label1.setForeground(new java.awt.Color(102, 102, 0));
-        Label1.setText("Lista Vendas");
+        JLabel1.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        JLabel1.setForeground(new java.awt.Color(102, 102, 0));
+        JLabel1.setText("Lista Vendas");
 
         btnvoltar.setBackground(new java.awt.Color(153, 153, 153));
         btnvoltar.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
@@ -74,7 +74,7 @@ private void listarVendas() {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(Label1, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(JLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(188, 188, 188))
             .addGroup(layout.createSequentialGroup()
                 .addGap(34, 34, 34)
@@ -87,7 +87,7 @@ private void listarVendas() {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addGap(15, 15, 15)
-                .addComponent(Label1)
+                .addComponent(JLabel1)
                 .addGap(30, 30, 30)
                 .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 351, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 41, Short.MAX_VALUE)
@@ -138,9 +138,9 @@ this.dispose();        // TODO add your handling code here:
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel Label1;
-    private javax.swing.JTable ListaVendas;
+    private javax.swing.JLabel JLabel1;
     private javax.swing.JButton btnvoltar;
     private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTable listavendas;
     // End of variables declaration//GEN-END:variables
 }
