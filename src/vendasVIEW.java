@@ -40,7 +40,7 @@ private void listarVendas() {
         JLabel1 = new javax.swing.JLabel();
         btnvoltar = new javax.swing.JButton();
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
         listavendas.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -50,7 +50,7 @@ private void listarVendas() {
                 {null, null, null, null}
             },
             new String [] {
-                "ID", "Nome", "Voltar", "Status"
+                "ID", "Nome", "Valor", "Status"
             }
         ));
         jScrollPane1.setViewportView(listavendas);
